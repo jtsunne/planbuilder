@@ -1,0 +1,6 @@
+vendor/
+.bin/
+.planbuilder/
+*.log
+.ralphex/
+CLAUDE-*.md
