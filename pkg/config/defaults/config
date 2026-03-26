@@ -1,0 +1,9 @@
+[planbuilder]
+max_iterations = 10
+max_verify_iterations = 5
+output_dir = docs/plans
+claude_command = claude
+codex_command = codex
+claude_args =
+codex_args =
+iteration_delay = 2s
